@@ -1,3 +1,4 @@
+// JS-TS Toolkit | Malaika Shehzadi | University of Gujrat
 // ============================================================
 //  JS-TS Toolkit — toolkit.js
 //  Modern JavaScript Utility Functions
