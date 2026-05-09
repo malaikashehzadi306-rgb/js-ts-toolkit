@@ -185,3 +185,5 @@ const byGrade = groupBy<Student>(students, ({ grade }: Student): string => grade
 
 - **GitHub Repo:** https://github.com/malaikashehzadi306-rgb/js-ts-toolkit
 - **LMS Submission:** CS408 — Assignment #2
+## Author
+Malaika Shehzadi | BS Computer Science | University of Gujrat
